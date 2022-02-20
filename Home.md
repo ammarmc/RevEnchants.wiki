@@ -144,9 +144,58 @@
       as RevEnchants has multiple currencies and also can create more
       this must be an option in your plugin config to get CurrencyID id or what Currency to use
       get players Currency Amount the have
+### Placeholder
+  - %RevEnchants_Currency_CurrencyID%  show tokens 
+    example
+    %RevEnchants_Currency_RevToken%
+    %RevEnchants_Currency_RevToken_FormattedA%
+    %RevEnchants_Currency_RevToken__FormattedB%
 
+  - %RevEnchants_LastTime_Currency_CurrencyID%  collected tokens last minute
+    example
+    %RevEnchants_LastTime_Currency_RevToken% 
+    %RevEnchants_LastTime_Currency_RevToken_FormattedA%
+    %RevEnchants_LastTime_Currency_RevToken__FormattedB%
 
- 
+  - %RevEnchants_Tool_Flag_Energy%  show Energy 
+    %RevEnchants_Tool_Flag_Energy_FormattedA%
+    %RevEnchants_Tool_Flag_Energy_FormattedB%
 
+  - %RevEnchants_LastTime_Energy%  collected Energy last minute
+    %RevEnchants_LastTime_Energy_FormattedA%
+    %RevEnchants_LastTime_Energy_FormattedB%
 
+  - %RevEnchants_Tool_Energy_Progress%   
+  - %RevEnchants_Tool_Energy_Percentage%  
+  - %RevEnchants_Tool_Durability_Progress%  
+  - %RevEnchants_Tool_Durability_Percentage%  
+  - %RevEnchants_Momentum_Time%   
+  - %RevEnchants_Momentum_Momentum%  
+  - %RevEnchants_Momentum_Percentage%  
+
+  - %RevEnchants_Tool_Enchant_EnchantID% get Enchants level 
+    example  please make sure id is the same of the config Enchants name /case sensitive
+    %RevEnchants_Tool_Enchant_Efficiency% 
+
+  - %RevEnchants_Enchant_Cost_EnchantID% get Enchants cost at player level
+    example  please make sure id is the same of the config Enchants name /case sensitive
+    %RevEnchants_Enchant_Cost_Efficiency%  
+
+  - %RevEnchants_Tool_Flag_FlagID% get flag level 
+    example  
+    %RevEnchants_Tool_Flag_Level% get tool level 
+    Flags List
+      - Level
+      - MaxLevel
+      - Enchants_Slots
+      - MaxEnchants_Slots
+      - UsedEnchants_Slots
+      - Shards_Slots
+      - MaxShards_Slots
+      - Energy
+      - MaxEnergy
+      - Durability
+      - MaxDurability
+      - Owner
+      - MaxEnergy
 
