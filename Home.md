@@ -199,3 +199,16 @@
      - Owner
      - MaxEnergy
 
+### Permission
+ - RevEnchants.Admin
+ - RevEnchants.AutoLevelUpTool
+ - RevEnchants.AutoRepair
+ - RevEnchants.Explosive
+ - RevEnchants.JackHammer
+ - RevEnchants.Extract
+ - RevEnchants.Withdraw.CurrencyID
+ - example:
+ - RevEnchants.Withdraw.RevToken
+
+
+
