@@ -149,13 +149,13 @@
     - example
     - %RevEnchants_Currency_RevToken%
     - %RevEnchants_Currency_RevToken_FormattedA%
-    - %RevEnchants_Currency_RevToken__FormattedB%
+    - %RevEnchants_Currency_RevToken_FormattedB%
 
   - %RevEnchants_LastTime_Currency_CurrencyID%  collected tokens last minute
     - example
     - %RevEnchants_LastTime_Currency_RevToken% 
     - %RevEnchants_LastTime_Currency_RevToken_FormattedA%
-    - %RevEnchants_LastTime_Currency_RevToken__FormattedB%
+    - %RevEnchants_LastTime_Currency_RevToken_FormattedB%
 
   - %RevEnchants_Tool_Flag_Energy%  show Energy 
     - %RevEnchants_Tool_Flag_Energy_FormattedA%
