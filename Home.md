@@ -209,6 +209,35 @@
  - RevEnchants.Withdraw.CurrencyID
  - example:
  - RevEnchants.Withdraw.RevToken
-
-
+### Commands
+ - /RevEnchants
+ - /re help
+ - /re shardslots player Amount
+ - /re Enchantslots player Amount
+ - /re Energy player Amount
+ - /re Lostshard player id Amount
+ - /re Shard player id level
+ - /re buyEnchants player id level
+ - /re Currency add CurrencyId player Amount
+ - /re Currency set CurrencyId player Amount
+ - /re Currency remove CurrencyId player Amount
+ - /re Currency item CurrencyId player Amount
+ - /re test EnchantsID BlocksAmount
+ - /re SaveItem  hold item in hand
+  - this Command will save item in SetupItems.yml
+  - thenyou can copy and use it to configure your Configs
+ - /RevAutolevelup
+ - /RevAutoRepair
+ - /Extract Amount/all
+ - /JackHammer
+ - /Explosive
+ - What was the command to use tokens? 
+ - it in Config Currency.yml  option commands
+  - example:
+  - /token
+  - /token player
+  - /token Withdraw Amount
+  - /token add player Amount
+  - /token  set player Amount
+  - /token remove player Amount
 
