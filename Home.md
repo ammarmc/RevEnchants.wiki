@@ -182,20 +182,20 @@
     - %RevEnchants_Enchant_Cost_Efficiency%  
 
   - %RevEnchants_Tool_Flag_FlagID% get flag level 
-    - example  
-    - %RevEnchants_Tool_Flag_Level% get tool level 
+   - example  
+   - %RevEnchants_Tool_Flag_Level% get tool level 
     - Flags List
-      - Level
-      - MaxLevel
-      - Enchants_Slots
-      - MaxEnchants_Slots
-      - UsedEnchants_Slots
-      - Shards_Slots
-      - MaxShards_Slots
-      - Energy
-      - MaxEnergy
-      - Durability
-      - MaxDurability
-      - Owner
-      - MaxEnergy
+     - Level
+     - MaxLevel
+     - Enchants_Slots
+     - MaxEnchants_Slots
+     - UsedEnchants_Slots
+     - Shards_Slots
+     - MaxShards_Slots
+     - Energy
+     - MaxEnergy
+     - Durability
+     - MaxDurability
+     - Owner
+     - MaxEnergy
 
