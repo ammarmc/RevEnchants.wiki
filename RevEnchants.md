@@ -2,11 +2,10 @@
 ![image](https://user-images.githubusercontent.com/25089437/154840990-0047f1cf-4b39-41d0-8a9d-9b1a588dae8e.png)
 
 ![image](https://user-images.githubusercontent.com/25089437/154841002-2395170e-1313-4165-bb8a-12d961658f97.png)
-### RevEnchants
+#RevEnchants
 - RevEnchants is minecraft plugin for multiple game modes one of them is prison
 
-## Start
-### Start2
+#Start
 - open RevEnchantsPlus.zip 
 - drag and drop jars to /plugins
 - item-nbt-api-plugin-2.8.0.jar
