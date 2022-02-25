@@ -60,7 +60,13 @@
   - ![image](https://user-images.githubusercontent.com/25089437/154818417-f630bf85-2ca2-4f74-b8d3-a4a11f99d16d.png)
   - ![image](https://user-images.githubusercontent.com/25089437/154818423-b382c529-8307-4b39-9727-5278ab8f247f.png)
   - ![image](https://user-images.githubusercontent.com/25089437/154818430-a444c474-3ae2-4c66-8294-ea2a134cfd93.png)
-
+## Fortune 
+  -if chance  success
+      -if MultiplyByLevel is true
+         -fortune  level * by blocks 
+      -if MultiplyByLevel is false
+         -get random number  between Min  and Max
+         random number * by blocks
 # setup Currency.yml
   - to create new Currency just copy Option 1 or 2
   - ID: is the id of the token  (the ID reference of the token)
