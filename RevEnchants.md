@@ -208,9 +208,19 @@
  - you have three options to increase performance
  ## option 1
  - reduce Lore Tool update
-  Lore.yml 
-  ![image](https://user-images.githubusercontent.com/25089437/156234034-5b8219df-7883-4996-825a-e6fecaa4e2d9.png)
-
+    - Lore.yml 
+    - ![image](https://user-images.githubusercontent.com/25089437/156234034-5b8219df-7883-4996-825a-e6fecaa4e2d9.png)
+    - require server restart
+ ## option 2
+ - reduce nbt request
+    - Config.yml
+    - ![image](https://user-images.githubusercontent.com/25089437/156234472-05607d54-5ea4-4420-8ae6-00b09d6f5723.png)
+    - require server restart
+ ## option 3
+ - reduce JackHammer blocks loop
+    - JackHammer.yml
+    - ![image](https://user-images.githubusercontent.com/25089437/156234595-0ac699f1-bf98-44fd-97d2-24e6a63850e6.png)
+    - require server restart
 # Permission
  - RevEnchants.Admin
  - RevEnchants.AutoLevelUpTool
