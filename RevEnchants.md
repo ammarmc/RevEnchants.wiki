@@ -204,6 +204,12 @@
      - MaxDurability
      - Owner
      - MaxEnergy
+# Lag and Tps Drop
+ - you have three options to increase performance
+ ## option 1
+ - reduce Lore Tool update
+  Lore.yml 
+  ![image](https://user-images.githubusercontent.com/25089437/156234034-5b8219df-7883-4996-825a-e6fecaa4e2d9.png)
 
 # Permission
  - RevEnchants.Admin
