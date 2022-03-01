@@ -205,6 +205,7 @@
      - Owner
      - MaxEnergy
 # Lag and Tps Drop
+ - RevEnchants has been tested with 200 player and 20 Tps while all three options are enabled
  - you have three options to increase performance
  ## option 1
  - reduce Lore Tool update
