@@ -71,7 +71,14 @@
   - to create new Currency just copy Option 1 or 2
   - ID: is the id of the token  (the ID reference of the token)
   - Commands   player type to access token  
-
+# MultiBreak
+  - MultiBreak basically is the blocks that broken by JackHammer or Explosive
+  - so if MultiBreak is true in KeysDiscover Enchants 
+  - KeysDiscover will apply to the broken blocks by JackHammer or Explosive
+  - the same chance as any normal blocks to receive a key from it
+  - sometimes that is too much so there is an option to limit the success (MultiBreakMaxSuccess)
+  - if MultiBreakMaxSuccess is 8 and JackHammer broke 200 block the maximum amount of successes to 
+  - receive a key will be 8
 # Enchants slots 
   - unlock ability to buy new Enchants
   - you can disable it or enable it in Enchants.yml 
