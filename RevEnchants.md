@@ -229,6 +229,11 @@
     - JackHammer.yml
     - ![image](https://user-images.githubusercontent.com/25089437/156234595-0ac699f1-bf98-44fd-97d2-24e6a63850e6.png)
     - require server restart
+ ## option 4
+ - this is very important if you have FastAsyncWorldEdit
+ - disable those options
+ - ![image](https://user-images.githubusercontent.com/25089437/156615482-8e95078a-7e84-4069-a991-e1efe3e2bab6.png)
+
 # Permission
  - RevEnchants.Admin
  - RevEnchants.AutoLevelUpTool
