@@ -3,25 +3,25 @@
 
 ![image](https://user-images.githubusercontent.com/25089437/154841002-2395170e-1313-4165-bb8a-12d961658f97.png)
 # RevEnchants
-- RevEnchants is minecraft plugin for multiple game modes one of them is prison
+- RevEnchants is a Minecraft plugin for multiple game modes, mainly Prison  
 
 # Start
-- open RevEnchantsPlus.zip 
-- drag and drop jars to /plugins
-- item-nbt-api-plugin-2.8.0.jar
-- RevEnchantsPlus.jar
-- RevWorldEditGuardApiOld
-	- if you Server version 1.8 to 1.14
-	- worldedit-bukkit-6.1.9
-	- worldguard-6.2
-- RevWorldEditGuardApiNew
-	- if you Server version 1.14 - 1.18
-	- worldedit-bukkit-7.2.6
-	- worldguard-bukkit-7.0.5
-- Restart the server
-- open /plugins/RevEnchants/License.yml 
-- setup your license key
-- Restart
+1. Open RevEnchantsPlus.zip 
+2. Drag and drop the following jar files into the `/plugins` directory:
+  - item-nbt-api-plugin-2.8.0.jar
+  - RevEnchantsPlus.jar
+  - RevWorldEditGuardApiOld*****
+	- *****ONLY USE THIS if your server runs on **versions 1.8 - 1.14**
+	- You must use **worldedit-bukkit-6.1.9** and **worldguard-6.2** for this to work!
+  - RevWorldEditGuardApiNew
+	- Use this if your server runs on **versions 1.14 - 1.18**
+	- You must use **worldedit-bukkit-7.2.6** and **worldguard-bukkit-7.0.5** for this to work!  
+  
+3. Restart the server
+- Get your license key by opening a ticket in our [Discord server](discord.gg/dUWt9PEht7)
+- open `/plugins/RevEnchants/License.yml` 
+- Add the license, like so:
+![image]
 
 
 # Setup Mines
@@ -53,7 +53,7 @@
   - this will show you current configuration and lot of information
   - ![image](https://user-images.githubusercontent.com/25089437/154818373-28a7e647-68ce-46f1-8108-805621587633.png)
   - this will show you if player has level 1 Explosive if he broke 1000 block
-  - Explosive will work 24 at the current chance setup
+  - Explosives will work 24 at the current chance setup
   - ![image](https://user-images.githubusercontent.com/25089437/154818385-0eb89631-e123-4ead-a224-c983c7a1c9d4.png)
   - other levels info
   - ![image](https://user-images.githubusercontent.com/25089437/154818409-b8846ea3-8be5-4718-b6db-0abb021942bc.png)
