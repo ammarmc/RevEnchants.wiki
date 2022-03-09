@@ -20,7 +20,7 @@
 3. Restart the server
 - Get your license key by opening a ticket in our [Discord server](discord.gg/dUWt9PEht7)
 - open `/plugins/RevEnchants/License.yml` 
-- Add the license, like so:
+- Add the license, like so:  
 ![image](https://cdn.discordapp.com/attachments/950358652882145330/951037490800775209/licensedemo.png)
 
 
@@ -70,57 +70,57 @@
 # Set up Currency.yml
   - to create a new Currency, just copy Option 1 or 2
   - `ID:` is the id of the token (the ID reference of the currency)
-  - `Command:` the prefix that the player types to access the currency
+  - `Command:` is the prefix that the player types to access the currency
 # MultiBreak
   - MultiBreak is the blocks that are broken by **JackHammer** or **Explosive**
   - So, if `MultiBreak` is `true` in `KeysDiscover` Enchants, 
   - **KeysDiscover** will apply to the broken blocks by **JackHammer** or **Explosive**
   - with the same chance as any normal blocks to receive a crate key from it
-  - Sometimes that is too much, so there is an option to limit the success, called `MultiBreakMaxSuccess`
-  - if `MultiBreakMaxSuccess` is `8` and `JackHammer` broke `200 blocks`, the maximum amount of successes to 
+  - Sometimes that is too much, so there is an option to limit the syccess, called `MultiBreakMaxSuccess`
+  - if `MultiBreakMaxSuccess` is `8` and JackHammer broke 200 blocks, the maximum amount of successes to 
   - receive a key will be 8
 # Enchant slots 
   - Unlock the ability to buy new slots to place your enchants
   - you can disable it or enable it in Enchants.yml 
   - `Start: 2` changes how many slots the player's pickaxe starts with
-  - `Max: 9` is the maximum amount of slots
-  - You can obtain slots typing `/re Enchantslots [player] [Amount]`
+  - `Max: 9` is the maximum amount of slots that a player's pickaxe can have
+  - You can obtain slots using `/re Enchantslots [player] [Amount]`
   - You can add slots to create/store or award them when a player prestiges
 # Shard slots 
-  - Unlock new slot to have more shards on the pickaxe
-  - you can disable it or enable it in Shards.yml 
-  - Start: 2 this option is how many slots pickaxe start with
-  - Max: 6 is the maximum amount of slots
-  - you can obtain slots using /re shardslots player Amount
-  - you can add slots to create/store or give them when player Prestige
+  - Unlock new slots to have more shards on your pickaxe
+  - You can disable/enable this in `Shards.yml` 
+  - `Start: 2` is how many slots the player's pickaxe start with
+  - `Max: 6` is the maximum amount of slots that a player's pickaxe can have
+  - You can obtain slots using `/re shardslots [player] [Amount]`
+  - You can add slots to create/store or give them when a player prestiges
 # Energy
-  - it's a system to level up your pickaxe
-  - you can disable it or enable it in Energy.yml 
-  - Start: 1000 this option is how much energy you need to level up to the next level
-  - Increase: 500 how much next level coset increase by
-  - Percentage: true increase cost by percentage if its set to true
+  - this is a system to level up your pickaxe
+  - You can disable/enable this in `Energy.yml` 
+  - `Start: 1000` is how much energy you need to level up to the next level
+  - `Increase: 500` is how much the cost will increase for the next level
+  - `Percentage: true` increases cost by a percentage if it is set to true
 # Level
-  - Max: 100 what is the maximum level of the pickaxe
-  - to disable this just remove the placeholder from the Lore
-  - you can execute commands on level up or give them a slots
+  - `Max: 100` sets the maximum level of the pickaxe
+  - To disable this, just remove the placeholder from the Lore section of the pickaxe
+  - You can execute commands on level-up or award Enchant and Shard slots
   - ![image](https://user-images.githubusercontent.com/25089437/154839955-1119df9e-b527-4036-ad7d-6b152331e8c2.png)
 # CustomDurability
-  - you can disable it or enable it in CustomDurability.yml 
-  - Start: 1000 this option is how much Durability pickaxe start with
-  - Increase-by-level: 1000  it's time they buy unbreaking enchantment to increase by this
+  - You can disable/enable this in `CustomDurability.yml`
+  - `Start: 1000` is how much Durability the player's pickaxe starts with
+  - `Increase-by-level: 1000` it's time they buy unbreaking enchantment to increase by this
 # LuckyBlock
-  - when player break specific block like sponge 
-  - it's going to execute commands 
-  - you can disable it or enable it in LuckyBlock.yml 
+  - When a player mines a specific block, like sponge 
+  - When a LuckyBlock is mined, special commands will run.
+  - You can disable/enable this in `LuckyBlock.yml` 
 # Drops
-  - you can disable it or enable it in Drops.yml 
-  - Enabled if you enable this RevEnchants will handle the blocks drop
-  - FixDrops: true this option will fix ores like coal and redstone and lapis lazuli to not drop more then one item
-  - Change:  Enabled if you enable this you can change specific drop 
-  -  on my server i have coalore drop coal ore not coal 
+  - You can disable/enable this in `Drops.yml` 
+  - `Enabled` if you enable this, **RevEnchants** will handle the block's drop(s)
+  - `FixDrops: true` this will fix ores like coal and redstone and lapis lazuli so that they do not drop more then one item
+  - `Change:  Enabled` if you enable this you, can change a specific drop 
+  -  _On my server, I have coal ore drop coal ore instead of coal_ 
   -  ![image](https://user-images.githubusercontent.com/25089437/154840339-e4041863-35ce-474d-81cd-bd0ab0d47295.png)
 # Tools
-  - Tools.yml to add more tools if you want like netherite pickaxe
+  - Check `Tools.yml` to add more tools like the Netherite Pickaxe
 # Lore
   - hear it depend on your settings which I recommend to do it the last
   - if you added more shards slots need to add Placeholder to the lore 
