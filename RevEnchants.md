@@ -10,8 +10,8 @@
 2. Drag and drop the following jar files into the `/plugins` directory:
   - item-nbt-api-plugin-2.8.0.jar
   - RevEnchantsPlus.jar
-  - RevWorldEditGuardApiOld*****
-	- *****ONLY USE THIS if your server runs on **versions 1.8 - 1.14**
+  - RevWorldEditGuardApiOld***
+	- ***ONLY USE THIS if your server runs on **versions 1.8 - 1.14**
 	- You must use **worldedit-bukkit-6.1.9** and **worldguard-6.2** for this to work!
   - RevWorldEditGuardApiNew
 	- Use this if your server runs on **versions 1.14 - 1.18**
