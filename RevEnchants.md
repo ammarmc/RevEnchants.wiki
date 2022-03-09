@@ -21,73 +21,73 @@
 - Get your license key by opening a ticket in our [Discord server](discord.gg/dUWt9PEht7)
 - open `/plugins/RevEnchants/License.yml` 
 - Add the license, like so:
-![image]
+![image](https://cdn.discordapp.com/attachments/950358652882145330/951037490800775209/licensedemo.png)
 
 
-# Setup Mines
+# Set up Mines
 - get any Mines plugin 
 	- Recommended and supported
-		- JetsPrisonMines
-		- PrisonMines
-		- Mines
+		- **JetsPrisonMines**
+		- **PrisonMines**
+		- **Mines**
 - Create the mine (must have region the same size as the mine)
   - select the mine with worldguard and do /rg create mine-a
-  - now add the flags
+  - now add the required flags (**YOU MUST ADD THESE FLAGS FOR THE PLUGIN TO WORK**)
     - /rg flag mine-a RevEnchants-Mine allow
     - /rg flag mine-a RevEnchants-Explosive allow
-    - /rg flag mine-a RevEnchants-JackHammer allow
+    - /rg flag mine-a RevEnchants-JackHammer allow  
 # Enchants
 ## Chance
-  - most Enchants has Chance: and Increase-Chance-by: options
-  - Chance: 1
-    - is the chance that Enchants start with level 1
-  - Increase-Chance-by: 0.1
-    - is the chance that each level will increase chance with it
-    - that will be  TotalChance = chance + (Increase-Chance-by * Level)
-      - if level is 5 and Chance is 1 and Increase-Chance-by is 0.1
-      - Total chance of level 5 will be 1.5
+  - most Enchants have `Chance:` and `Increase-Chance-by:` options
+  - `Chance: 1`
+    - This is the chance that Enchants start at Level 1
+  - `Increase-Chance-by: 0.1`
+    - This is the chance that each level will increase its chance
+    - We will call this the _Total Chance_, where Total Chance = chance + (Increase-Chance-by * Level)
+      - For example, if the level is 5, the Chance is 1, and Increase-Chance-by is 0.1: 
+      - The Total Chance at level 5 will be 1.5
 
 ## Test Chance
-  - use /re test EnchantsID BlocksAmount
-  - example /re test Explosive 1000
-  - this will show you current configuration and lot of information
+  - use `/re test EnchantsID BlocksAmount`
+  - For example, `/re test Explosive 1000`
+  - This will show you the current configuration and a lot of other information about the test
   - ![image](https://user-images.githubusercontent.com/25089437/154818373-28a7e647-68ce-46f1-8108-805621587633.png)
-  - this will show you if player has level 1 Explosive if he broke 1000 block
+  - This will show you if a player has level 1 Explosive if he mined 1000 blocks
   - Explosives will work 24 at the current chance setup
   - ![image](https://user-images.githubusercontent.com/25089437/154818385-0eb89631-e123-4ead-a224-c983c7a1c9d4.png)
-  - other levels info
+  - other levels' info
   - ![image](https://user-images.githubusercontent.com/25089437/154818409-b8846ea3-8be5-4718-b6db-0abb021942bc.png)
   - ![image](https://user-images.githubusercontent.com/25089437/154818417-f630bf85-2ca2-4f74-b8d3-a4a11f99d16d.png)
   - ![image](https://user-images.githubusercontent.com/25089437/154818423-b382c529-8307-4b39-9727-5278ab8f247f.png)
   - ![image](https://user-images.githubusercontent.com/25089437/154818430-a444c474-3ae2-4c66-8294-ea2a134cfd93.png)
 ## Fortune 
-  -if chance  success
+  -if chance success
       -if MultiplyByLevel is true
-         -fortune  level * by blocks 
+         - fortune  level * blocks 
       -if MultiplyByLevel is false
-         -get random number  between Min  and Max
-         random number * by blocks
-# setup Currency.yml
-  - to create new Currency just copy Option 1 or 2
-  - ID: is the id of the token  (the ID reference of the token)
-  - Commands   player type to access token  
+         - gets random number between Min and Max
+         random number * blocks
+# Set up Currency.yml
+  - to create a new Currency, just copy Option 1 or 2
+  - `ID:` is the id of the token (the ID reference of the currency)
+  - `Command:` the prefix that the player types to access the currency
 # MultiBreak
-  - MultiBreak basically is the blocks that broken by JackHammer or Explosive
-  - so if MultiBreak is true in KeysDiscover Enchants 
-  - KeysDiscover will apply to the broken blocks by JackHammer or Explosive
-  - the same chance as any normal blocks to receive a key from it
-  - sometimes that is too much so there is an option to limit the success (MultiBreakMaxSuccess)
-  - if MultiBreakMaxSuccess is 8 and JackHammer broke 200 block the maximum amount of successes to 
+  - MultiBreak is the blocks that are broken by **JackHammer** or **Explosive**
+  - So, if `MultiBreak` is `true` in `KeysDiscover` Enchants, 
+  - **KeysDiscover** will apply to the broken blocks by **JackHammer** or **Explosive**
+  - with the same chance as any normal blocks to receive a crate key from it
+  - Sometimes that is too much, so there is an option to limit the success, called `MultiBreakMaxSuccess`
+  - if `MultiBreakMaxSuccess` is `8` and `JackHammer` broke `200 blocks`, the maximum amount of successes to 
   - receive a key will be 8
-# Enchants slots 
-  - unlock ability to buy new Enchants
+# Enchant slots 
+  - Unlock the ability to buy new slots to place your enchants
   - you can disable it or enable it in Enchants.yml 
-  - Start: 2 this option is how many slots pickaxe start with
-  - Max: 9 is the maximum amount of slots
-  - you can obtain slots using /re Enchantslots player Amount
-  - you can add slots to create/store or give them when player Prestige
+  - `Start: 2` changes how many slots the player's pickaxe starts with
+  - `Max: 9` is the maximum amount of slots
+  - You can obtain slots typing `/re Enchantslots [player] [Amount]`
+  - You can add slots to create/store or award them when a player prestiges
 # Shard slots 
-  - unlock new slot to have more shards on the pickaxe
+  - Unlock new slot to have more shards on the pickaxe
   - you can disable it or enable it in Shards.yml 
   - Start: 2 this option is how many slots pickaxe start with
   - Max: 6 is the maximum amount of slots
