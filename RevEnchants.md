@@ -25,35 +25,34 @@
 
 
 # Set up Mines
-- get any Mines plugin 
-	- Recommended and supported
+- Get any Mines plugin 
+	- Recommended and supported:
 		- **JetsPrisonMines**
 		- **PrisonMines**
 		- **Mines**
 - Create the mine (must have region the same size as the mine)
-  - select the mine with worldguard and do /rg create mine-a
-  - now add the required flags (**YOU MUST ADD THESE FLAGS FOR THE PLUGIN TO WORK**)
-    - /rg flag mine-a RevEnchants-Mine allow
-    - /rg flag mine-a RevEnchants-Explosive allow
-    - /rg flag mine-a RevEnchants-JackHammer allow  
+  - Select the mine with worldguard and do /rg create mine-a
+  - Add the required flags (**YOU MUST ADD THESE FLAGS FOR THE PLUGIN TO WORK**)
+    - `/rg flag mine-a RevEnchants-Mine allow`
+    - `/rg flag mine-a RevEnchants-Explosive allow`
+    - `/rg flag mine-a RevEnchants-JackHammer allow`  
 # Enchants
 ## Chance
-  - most Enchants have `Chance:` and `Increase-Chance-by:` options
+  - Most Enchants have `Chance:` and `Increase-Chance-by:` options
   - `Chance: 1`
     - This is the chance that Enchants start at Level 1
   - `Increase-Chance-by: 0.1`
     - This is the chance that each level will increase its chance
     - We will call this the _Total Chance_, where Total Chance = chance + (Increase-Chance-by * Level)
-      - For example, if the level is 5, the Chance is 1, and Increase-Chance-by is 0.1: 
-      - The Total Chance at level 5 will be 1.5
+      - For example, if the level is 5, the Chance is 1, and `Increase-Chance-by` is 0.1:  
+	  The Total Chance at level 5 will be 1.5
 
 ## Test Chance
-  - use `/re test EnchantsID BlocksAmount`
-  - For example, `/re test Explosive 1000`
+  - Use `/re test EnchantsID BlocksAmount` (ex. `/re test Explosive 1000`)
   - This will show you the current configuration and a lot of other information about the test
   - ![image](https://user-images.githubusercontent.com/25089437/154818373-28a7e647-68ce-46f1-8108-805621587633.png)
-  - This will show you if a player has level 1 Explosive if he mined 1000 blocks
-  - Explosives will work 24 at the current chance setup
+  - This shows you what happens if a player has Explosive level 1 and 1000 blocks
+  - Explosive will activate 24 times at the current chance
   - ![image](https://user-images.githubusercontent.com/25089437/154818385-0eb89631-e123-4ead-a224-c983c7a1c9d4.png)
   - other levels' info
   - ![image](https://user-images.githubusercontent.com/25089437/154818409-b8846ea3-8be5-4718-b6db-0abb021942bc.png)
@@ -61,27 +60,27 @@
   - ![image](https://user-images.githubusercontent.com/25089437/154818423-b382c529-8307-4b39-9727-5278ab8f247f.png)
   - ![image](https://user-images.githubusercontent.com/25089437/154818430-a444c474-3ae2-4c66-8294-ea2a134cfd93.png)
 ## Fortune 
-  -if chance success
-      -if MultiplyByLevel is true
+  - If chance success
+      - If `MultiplyByLevel` is `true`
          - fortune  level * blocks 
-      -if MultiplyByLevel is false
+      - If `MultiplyByLevel` is `false`
          - gets random number between Min and Max
          random number * blocks
 # Set up Currency.yml
-  - to create a new Currency, just copy Option 1 or 2
+  - To create a new currency, just copy Option 1 or 2
   - `ID:` is the id of the token (the ID reference of the currency)
   - `Command:` is the prefix that the player types to access the currency
 # MultiBreak
-  - MultiBreak is the blocks that are broken by **JackHammer** or **Explosive**
+  - MultiBreak represents the blocks broken by **JackHammer** or **Explosive**
   - So, if `MultiBreak` is `true` in `KeysDiscover` Enchants, 
-  - **KeysDiscover** will apply to the broken blocks by **JackHammer** or **Explosive**
-  - with the same chance as any normal blocks to receive a crate key from it
-  - Sometimes that is too much, so there is an option to limit the syccess, called `MultiBreakMaxSuccess`
-  - if `MultiBreakMaxSuccess` is `8` and JackHammer broke 200 blocks, the maximum amount of successes to 
-  - receive a key will be 8
+  - **KeysDiscover** will apply to the blocks broken by **JackHammer** or **Explosive**  
+  with the same chance as any normal blocks to receive a crate key upon mining it
+  - If you feel that the success rate is too high, there is an option to limit the success, called `MultiBreakMaxSuccess`
+  - If `MultiBreakMaxSuccess` is `8` and **JackHammer** broke 200 blocks, the maximum amount of keys 
+  discovered will be 8
 # Enchant slots 
-  - Unlock the ability to buy new slots to place your enchants
-  - you can disable it or enable it in Enchants.yml 
+  - Unlock new slots to have more enchants for your pickaxe
+  - You can enable/disable this in `Enchants.yml` 
   - `Start: 2` changes how many slots the player's pickaxe starts with
   - `Max: 9` is the maximum amount of slots that a player's pickaxe can have
   - You can obtain slots using `/re Enchantslots [player] [Amount]`
@@ -94,9 +93,9 @@
   - You can obtain slots using `/re shardslots [player] [Amount]`
   - You can add slots to create/store or give them when a player prestiges
 # Energy
-  - this is a system to level up your pickaxe
+  - This is a system to level up your pickaxe
   - You can disable/enable this in `Energy.yml` 
-  - `Start: 1000` is how much energy you need to level up to the next level
+  - `Start: 1000` is how much energy you need to level up your pickaxe
   - `Increase: 500` is how much the cost will increase for the next level
   - `Percentage: true` increases cost by a percentage if it is set to true
 # Level
@@ -108,22 +107,21 @@
   - You can disable/enable this in `CustomDurability.yml`
   - `Start: 1000` is how much Durability the player's pickaxe starts with
   - `Increase-by-level: 1000` it's time they buy unbreaking enchantment to increase by this
-# LuckyBlock
-  - When a player mines a specific block, like sponge 
-  - When a LuckyBlock is mined, special commands will run.
+# LuckyBlock 
+  - When a LuckyBlock is mined (ex. Sponge block), special commands will run
   - You can disable/enable this in `LuckyBlock.yml` 
 # Drops
   - You can disable/enable this in `Drops.yml` 
   - `Enabled` if you enable this, **RevEnchants** will handle the block's drop(s)
-  - `FixDrops: true` this will fix ores like coal and redstone and lapis lazuli so that they do not drop more then one item
-  - `Change:  Enabled` if you enable this you, can change a specific drop 
+  - `FixDrops: true` this will fix ores like coal and redstone and lapis lazuli so that they do not drop more than one item
+  - `Change:  Enabled` if you enable this, you can change specific drops 
   -  _On my server, I have coal ore drop coal ore instead of coal_ 
   -  ![image](https://user-images.githubusercontent.com/25089437/154840339-e4041863-35ce-474d-81cd-bd0ab0d47295.png)
 # Tools
-  - Check `Tools.yml` to add more tools like the Netherite Pickaxe
+  - Check `Tools.yml` to add more tools, like the Netherite Pickaxe
 # Lore
-  - hear it depend on your settings which I recommend to do it the last
-  - if you added more shards slots need to add Placeholder to the lore 
+  - This depends on your settings, so I recommend to configure this last
+  - if you added more shards slotsm you need to add Placeholders to the Lore 
      - %Rev_Shard_4_Name% %Rev_Shard_4_Level%
      - %Rev_Shard_5_Name% %Rev_Shard_5_Level_Formatted%
      - %Rev_Shard_6_Name% %Rev_Shard_6_Level_Roman%
@@ -135,37 +133,37 @@
          - %Rev_Enchant_Efficiency_Level_Roman%
   - I highly recommend you to remove placeholders that you did not use or are disabled from the lore
 # LostShard
-  - it's a way for the player to obtain random Shard
-  - you can add LostShard to the crates or sell them on the store
-  - you can disable it or enable it in LostShard.yml 
+  - This is a way for the player to obtain a random Shard
+  - You can add LostShard to crates or sell them in a store
+  - You can disable it or enable it in LostShard.yml 
   - LostShard has the ability to create multiple tiers
-  - when a player redeem it will give Random shard and level from the list of the tier
-  - tier 1: (/re Lostshard player 1 1)  tier 2:  (/re Lostshard player 2 1)
+  - When a player redeems it, it will give a random shard and level from the list for that tier
+  - Tier 1: (`/re Lostshard player 1 1`)  tier 2:  (`/re Lostshard player 2 1`)
   - ![image](https://user-images.githubusercontent.com/25089437/154840779-2d03325f-e844-4fca-9f66-7115a9098efb.png)
   - ![image](https://user-images.githubusercontent.com/25089437/154840824-d668e6bc-fb78-4b92-9748-709966d7f07a.png)
-# questions
-
+# FAQ
+- Nothing yet
 # API
   - [Download API](https://github.com/ammarmc/RevEnchants/raw/main/RevEnchantsApi.jar)
-  - long getCurrency(OfflinePlayer p, String CurrencyID)
-  - depositCurrency(OfflinePlayer p, long Amount,String CurrencyID, CurrencyReceiveReason Reason)
-  - withdrawCurrency(OfflinePlayer p, long Amount,String CurrencyID)
-  - setCurrency(OfflinePlayer p,long Amount,String CurrencyID)
-  - String getCurrencyName(String CurrencyID)
-  - String getCurrencySymbol(String CurrencyID)
-      CurrencyID can be found is Currency.yml
-      as RevEnchants has multiple currencies and also can create more
-      this must be an option in your plugin config to get CurrencyID id or what Currency to use
-      get players Currency Amount the have
+  - `long getCurrency(OfflinePlayer p, String CurrencyID)`
+  - `depositCurrency(OfflinePlayer p, long Amount,String CurrencyID, CurrencyReceiveReason Reason)`
+  - `withdrawCurrency(OfflinePlayer p, long Amount,String CurrencyID)`
+  - `setCurrency(OfflinePlayer p,long Amount,String CurrencyID)`
+  - `String getCurrencyName(String CurrencyID)`
+  - `String getCurrencySymbol(String CurrencyID)`
+      - `CurrencyID` can be found in `Currency.yml`  
+      - RevEnchants has multiple currencies, and can create more  
+         - This must also be an option in your plugin config to get CurrencyID id or what currency to use  
+           in order to get th amount of currency a player has
 # Placeholder
-  - %RevEnchants_Currency_CurrencyID%  show tokens 
-    - example
+  - %RevEnchants_Currency_CurrencyID% (show tokens) 
+    - Ex. 
     - %RevEnchants_Currency_RevToken%
     - %RevEnchants_Currency_RevToken_FormattedA%
     - %RevEnchants_Currency_RevToken_FormattedB%
 
-  - %RevEnchants_LastTime_Currency_CurrencyID%  collected tokens last minute
-    - example
+  - %RevEnchants_LastTime_Currency_CurrencyID%  (collected tokens in the last minute)
+    - Ex.
     - %RevEnchants_LastTime_Currency_RevToken% 
     - %RevEnchants_LastTime_Currency_RevToken_FormattedA%
     - %RevEnchants_LastTime_Currency_RevToken_FormattedB%
@@ -174,7 +172,7 @@
     - %RevEnchants_Tool_Flag_Energy_FormattedA%
     - %RevEnchants_Tool_Flag_Energy_FormattedB%
 
-  - %RevEnchants_LastTime_Energy%  collected Energy last minute
+  - %RevEnchants_LastTime_Energy%  (collected Energy in the last minute)
     - %RevEnchants_LastTime_Energy_FormattedA%
     - %RevEnchants_LastTime_Energy_FormattedB%
 
@@ -186,17 +184,17 @@
   - %RevEnchants_Momentum_Momentum%  
   - %RevEnchants_Momentum_Percentage%  
 
-  - %RevEnchants_Tool_Enchant_EnchantID% get Enchants level 
-    - example  please make sure id is the same of the config Enchants name /case sensitive
+  - %RevEnchants_Tool_Enchant_EnchantID% (get Enchants' level) 
+    - Ex.; Please make sure the ID is the same as the one in the config **Enchants name is case sensitive**
     - %RevEnchants_Tool_Enchant_Efficiency% 
 
-  - %RevEnchants_Enchant_Cost_EnchantID% get Enchants cost at player level
-    - example  please make sure id is the same of the config Enchants name /case sensitive
+  - %RevEnchants_Enchant_Cost_EnchantID% (get Enchants' cost at player level)
+    - Ex.; Please make sure the ID is the same as the one in the config **Enchants name is case sensitive**
     - %RevEnchants_Enchant_Cost_Efficiency%  
 
-  - %RevEnchants_Tool_Flag_FlagID% get flag level 
-   - example  
-   - %RevEnchants_Tool_Flag_Level% get tool level 
+  - %RevEnchants_Tool_Flag_FlagID% (get flag level) 
+   - Ex.  
+   - %RevEnchants_Tool_Flag_Level% (get tool level) 
     - Flags List
      - Level
      - MaxLevel
@@ -212,29 +210,29 @@
      - Owner
      - MaxEnergy
 # Lag and Tps Drop
- - RevEnchants has been tested with 200 player and 20 Tps while all three options are enabled
- - you have three options to increase performance
- ## option 1
- - reduce Lore Tool update
-    - Lore.yml 
+ - RevEnchants was tested with 200 players online and maintained 20 TPS while all three options to increase performance were enabled
+ - **You have three options to increase performance:**
+ ## Option 1
+ - Reduce Lore Tool update
+    - `Lore.yml` 
     - ![image](https://user-images.githubusercontent.com/25089437/156234034-5b8219df-7883-4996-825a-e6fecaa4e2d9.png)
     - require server restart
- ## option 2
- - reduce nbt request
-    - Config.yml
+ ## Option 2
+ - Reduce NBT requests
+    - `Config.yml`
     - ![image](https://user-images.githubusercontent.com/25089437/156234472-05607d54-5ea4-4420-8ae6-00b09d6f5723.png)
     - require server restart
- ## option 3
- - reduce JackHammer blocks loop
-    - JackHammer.yml
+ ## Option 3
+ - Reduce JackHammer blocks loop
+    - `JackHammer.yml`
     - ![image](https://user-images.githubusercontent.com/25089437/156234595-0ac699f1-bf98-44fd-97d2-24e6a63850e6.png)
     - require server restart
- ## option 4
- - this is very important if you have FastAsyncWorldEdit
- - disable those options
+ ## Option 4 (for FAWE)
+ - This is very important if you have FastAsyncWorldEdit
+ - Disable the options shown below: 
  - ![image](https://user-images.githubusercontent.com/25089437/156615482-8e95078a-7e84-4069-a991-e1efe3e2bab6.png)
 
-# Permission
+# Permissions
  - RevEnchants.Admin
  - RevEnchants.AutoLevelUpTool
  - RevEnchants.AutoRepair
@@ -245,34 +243,33 @@
  - example:
  - RevEnchants.Withdraw.RevToken
 # Commands
- - /RevEnchants
- - /re help
- - /re shardslots player Amount
- - /re Enchantslots player Amount
- - /re Energy player Amount
- - /re Lostshard player id Amount
- - /re Shard player id level
- - /re buyEnchants player id level
- - /re Currency add CurrencyId player Amount
- - /re Currency set CurrencyId player Amount
- - /re Currency remove CurrencyId player Amount
- - /re Currency item CurrencyId player Amount
- - /re test EnchantsID BlocksAmount
- - /re SaveItem  hold item in hand
-  - this Command will save item in SetupItems.yml
-  - thenyou can copy and use it to configure your Configs
- - /RevAutolevelup
- - /RevAutoRepair
- - /Extract Amount/all
- - /JackHammer
- - /Explosive
- - What was the command to use tokens? 
- - it in Config Currency.yml  option commands
-  - example:
-  - /token
-  - /token player
-  - /token Withdraw Amount
-  - /token add player Amount
-  - /token  set player Amount
-  - /token remove player Amount
-
+ - `/RevEnchants`
+ - `/re help`
+ - `/re shardslots player Amount`
+ - `/re Enchantslots player Amount`
+ - `/re Energy player Amount`
+ - `/re Lostshard player id Amount`
+ - `/re Shard player id level`
+ - `/re buyEnchants player id level`
+ - `/re Currency add CurrencyId player Amount`
+ - `/re Currency set CurrencyId player Amount`
+ - `/re Currency remove CurrencyId player Amount`
+ - `/re Currency item CurrencyId player Amount`
+ - `/re test EnchantsID BlocksAmount`
+ - `/re SaveItem (hold item in hand)`
+  - This command will save the item in `SetupItems.yml`
+  - Then, you can copy it and use it to configure your configs
+ - `/RevAutolevelup`
+ - `/RevAutoRepair`
+ - `/Extract Amount/all`
+ - `/JackHammer`
+ - `/Explosive`
+ - *What was the command to use tokens?* 
+ - It is in `Currency.yml` option commands
+  - Ex.
+  - `/token`
+  - `/token player`
+  - `/token Withdraw Amount`
+  - `/token add player Amount`
+  - `/token  set player Amount`
+  - `/token remove player Amount`
