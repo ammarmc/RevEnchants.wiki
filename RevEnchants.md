@@ -5,7 +5,7 @@
 # RevEnchants
 - RevEnchants is a Minecraft plugin for multiple game modes, mainly Prison  
 
-# # Start
+# Start
 1. Open RevEnchantsPlus.zip 
 2. Drag and drop the following jar files into the `/plugins` directory:
   - item-nbt-api-plugin-2.8.0.jar
