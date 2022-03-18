@@ -36,6 +36,9 @@
     - `/rg flag mine-a RevEnchants-Mine allow`
     - `/rg flag mine-a RevEnchants-Explosive allow`
     - `/rg flag mine-a RevEnchants-JackHammer allow`  
+    - `/rg flag mine-a RevEnchants-ThorHammer allow`
+    - `/rg flag mine-a RevEnchants-Laser allow`
+    - `/rg flag mine-a RevEnchants-MeteorShower allow`    
 # Enchants
 ## Chance
   - Most Enchants have `Chance:` and `Increase-Chance-by:` options
