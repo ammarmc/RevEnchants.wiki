@@ -1,4 +1,6 @@
-`Currency:
+`
+***
+Currency:
   Vault:
     Name: '&cdollar'
     Symbol: '&c$'
@@ -75,3 +77,6 @@
     - Gems
     
 LastTimeCurrencySeconds: 60`
+***
+
+***
