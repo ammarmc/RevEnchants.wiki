@@ -8,7 +8,7 @@
 # Start
 1. Open RevEnchantsPlus.zip 
 2. Drag and drop the following jar files into the `/plugins` directory:
-  - item-nbt-api-plugin-2.8.0.jar
+  - [NBT API](https://www.spigotmc.org/resources/nbt-api.7939/)
   - RevEnchantsPlus.jar
   - RevWorldEditGuardApiOld***
 	- ***ONLY USE THIS if your server runs on **versions 1.8 - 1.14**
