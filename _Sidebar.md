@@ -1,2 +1,2 @@
-Currency.yml
-Currency2.yml
+*Currency.yml
+*Currency2.yml
