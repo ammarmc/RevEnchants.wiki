@@ -39,6 +39,10 @@
     - `/rg flag mine-a RevEnchants-ThorHammer allow`
     - `/rg flag mine-a RevEnchants-Laser allow`
     - `/rg flag mine-a RevEnchants-MeteorShower allow`    
+- **restart the server after adding all the flags and creating the regions**
+- **restart the server after adding all the flags and creating the regions**
+- **restart the server after adding all the flags and creating the regions**
+- **restart the server after adding all the flags and creating the regions**
 # Enchants
 ## Chance
   - Most Enchants have `Chance:` and `Increase-Chance-by:` options
