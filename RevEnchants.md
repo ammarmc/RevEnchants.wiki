@@ -239,6 +239,7 @@
  - RevEnchants.Admin
  - RevEnchants.AutoLevelUpTool
  - RevEnchants.AutoRepair
+ - RevEnchants.Repair
  - RevEnchants.Explosive
  - RevEnchants.JackHammer
  - RevEnchants.Extract
@@ -267,6 +268,8 @@
  - `/Extract Amount/all`
  - `/JackHammer`
  - `/Explosive`
+ - `/RevRepair`
+ - `/RevMomentum`
  - *What was the command to use tokens?* 
  - It is in `Currency.yml` option commands
   - Ex.
