@@ -3,7 +3,7 @@
    **also you can limit that or disable it in the configuration**
 
 - **Unbreaking**
-   Increase your pickaxe durability
+   - Increase your pickaxe durability
 - **Transfuse**
    chance to turn mined materials  you mine into an upper tier ex coal to iron
 - **TokenDiscover**
