@@ -5,24 +5,62 @@
 - **Unbreaking**
    - Increase your pickaxe durability
 - **Transfuse**
-   chance to turn mined materials  you mine into an upper tier ex coal to iron
+   - chance to turn mined materials  you mine into an upper tier ex coal to iron
 - **TokenDiscover**
-   Chance to get more Tokens as you mine the chance depend on the level
+   - Chance to get more Tokens as you mine the chance depend on the level
 - **ThorHammer**
-   struck the mine with lighting break multiple blocks
+   - struck the mine with lighting break multiple blocks
 - **Speed**
-   gives you speed effect or increase player speed
+   - gives you speed effect or increase player speed
 - **SpareChange**
-   Chance to get money as you mine the chance depend on the level
-- **SellMultiplier** (Require RevAutoSell)
-   Increase your pickaxe Selling Multiplier work just with autosell / autosell enchants / autosell shard
+   - Chance to get money as you mine the chance depend on the level
+- **SellMultiplier**
+   -  (Require RevAutoSell)
+   - Increase your pickaxe Selling Multiplier work just with autosell / autosell enchants / autosell shard
 - **NightVision**
-   
-
-
-
-
-
-
-
-
+   - gives you NightVision effect
+- **Momentum**
+   - Get double Energy and Tokens when Momentum reaches 100%
+- **MeteorShower**
+   - spawn Meteor Shower break multiple blocks
+- **Luck**
+   - Increase the chance of all Enchants on your pickaxe chance depend on level
+- **Laser**
+   - remove Lines from the mine
+- **KeysDiscover**
+   - Chance to get Random crates key as you mine the chance depend on the level
+- **JumpBoost**
+   - gives you JumpBoost effect
+- **JackHammer**
+   - Remove a whole layer from the mine
+- **ItemsCollector**
+   - Chance to get Random Item as you mine 
+- **Haste**
+   - gives you Haste effect
+- **Fortune**
+   - increase block drops
+- **Fly**
+   - Give you ability to fly
+- **Explosive**
+   - Break 3 * 3 area
+- **Experience**
+   - Chance to get more exp from mining  
+- **EnergyCollector**
+   - Chance to get more nergy from mining 
+- **Efficiency**
+   - Mine faster
+- **CratesFinder**
+   - Chance to get Random crates key as you mine the chance depend on the level
+- **CoinDiscover**
+   - Chance to get more Coins as you mine the chance depend on the level
+- **Charity**
+   - Chance to get more money and give everyone online
+- **Blessing**
+   - Chance to get more Tokens and give everyone online
+- **BeaconDiscover**
+   - Chance to get Beacon as you mine the chance depend on the level
+- **AutoSell**
+   -  (Require RevAutoSell or ClipAutoSell)
+   - a chance to sell drops and inventory chance depend on level
+- **AutoSmelter**
+   - chance to Smelt ores you mine
