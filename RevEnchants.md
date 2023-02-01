@@ -199,10 +199,20 @@
     - Ex.; Please make sure the ID is the same as the one in the config **Enchants name is case sensitive**
     - %RevEnchants_Enchant_Cost_Efficiency%  
 
+
+  - %RevEnchants_Tool_Enchant_CurrentChance_EnchantID% (get Enchants' Current Chance) 
+    - Ex.; Please make sure the ID is the same as the one in the config **Enchants name is case sensitive**
+    - %RevEnchants_Tool_Enchant_Efficiency% 
+
+  - %RevEnchants_Tool_Enchant_CurrentChance_EnchantID% (get Enchants'  Current Chance )
+    - Ex.; Please make sure the ID is the same as the one in the config **Enchants name is case sensitive**
+    - %RevEnchants_Enchant_CurrentChance_Efficiency%  
+
   - %RevEnchants_Tool_Flag_FlagID% (get flag level) 
    - Ex.  
    - %RevEnchants_Tool_Flag_Level% (get tool level) 
     - Flags List
+     - Blocks
      - Level
      - MaxLevel
      - Enchants_Slots
