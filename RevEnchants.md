@@ -198,15 +198,15 @@
   - %RevEnchants_Enchant_Cost_EnchantID% (get Enchants' cost at player level)
     - Ex.; Please make sure the ID is the same as the one in the config **Enchants name is case sensitive**
     - %RevEnchants_Enchant_Cost_Efficiency%  
-
+    - %RevEnchants_Enchant_Cost_Efficiency_FormattedA%  
+    - %RevEnchants_Enchant_Cost_Efficiency_FormattedB%  
 
   - %RevEnchants_Tool_Enchant_CurrentChance_EnchantID% (get Enchants' Current Chance) 
     - Ex.; Please make sure the ID is the same as the one in the config **Enchants name is case sensitive**
-    - %RevEnchants_Tool_Enchant_Efficiency% 
+    - %RevEnchants_Tool_CurrentChance_Efficiency% 
+    - %RevEnchants_Tool_CurrentChance_Efficiency_FormattedA% 
+    - %RevEnchants_Tool_CurrentChance_Efficiency_FormattedB% 
 
-  - %RevEnchants_Tool_Enchant_CurrentChance_EnchantID% (get Enchants'  Current Chance )
-    - Ex.; Please make sure the ID is the same as the one in the config **Enchants name is case sensitive**
-    - %RevEnchants_Enchant_CurrentChance_Efficiency%  
 
   - %RevEnchants_Tool_Flag_FlagID% (get flag level) 
    - Ex.  
