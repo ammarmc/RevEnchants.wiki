@@ -64,3 +64,5 @@
    - a chance to sell drops and inventory chance depend on level
 - **AutoSmelter**
    - chance to Smelt ores you mine
+- **BigBang**
+   - Remove the whole mine
