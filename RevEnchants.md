@@ -38,7 +38,9 @@
     - `/rg flag mine-a RevEnchants-JackHammer allow`  
     - `/rg flag mine-a RevEnchants-ThorHammer allow`
     - `/rg flag mine-a RevEnchants-Laser allow`
-    - `/rg flag mine-a RevEnchants-MeteorShower allow`    
+    - `/rg flag mine-a RevEnchants-MeteorShower allow`   
+    - `/rg flag mine-a RevEnchants-BigBang allow`  
+    - if you can't find the flags go to plugins/RevWEGApi/Config.yml and add them to the list and restart
 - **restart the server after adding all the flags and creating the regions**
 - **restart the server after adding all the flags and creating the regions**
 - **restart the server after adding all the flags and creating the regions**
@@ -256,6 +258,10 @@
  - RevEnchants.Repair
  - RevEnchants.Explosive
  - RevEnchants.JackHammer
+ - RevEnchants.BigBang
+ - RevEnchants.MeteorShower
+ - RevEnchants.ThorHammer
+ - RevEnchants.Laser
  - RevEnchants.Extract
  - RevEnchants.Withdraw.CurrencyID
  - example:
@@ -281,6 +287,9 @@
  - `/RevAutoRepair`
  - `/Extract Amount/all`
  - `/JackHammer`
+ - `/MeteorShower`
+ - `/BigBang`
+ - `/Laser`
  - `/Explosive`
  - `/RevRepair`
  - `/RevMomentum`
