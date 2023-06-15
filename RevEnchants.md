@@ -203,6 +203,19 @@
     - %RevEnchants_Enchant_Cost_Efficiency_FormattedA%  
     - %RevEnchants_Enchant_Cost_Efficiency_FormattedB%  
 
+  - %RevEnchants_Enchant_CostOF_Number_EnchantID% (get Enchants' cost for next 5 levels)
+    - Ex.; Please make sure the ID is the same as the one in the config **Enchants name is case sensitive**
+    - Ex.; Please make sure the Number to get total of next levels you want get price of
+    - if you change Number to 5 it will give you the total cost of the next 5 level 
+    - %RevEnchants_Enchant_CostOF_5_Efficiency%  
+    - %RevEnchants_Enchant_CostOF_5_Efficiency_FormattedA%  
+    - %RevEnchants_Enchant_CostOF_5_Efficiency_FormattedB%  
+    - if you change Number to 10 it will give you the total cost of the next 10 level 
+    - %RevEnchants_Enchant_CostOF_10_Efficiency%  
+    - %RevEnchants_Enchant_CostOF_10_Efficiency_FormattedA%  
+    - %RevEnchants_Enchant_CostOF_10_Efficiency_FormattedB%  
+
+
   - %RevEnchants_Enchant_CurrentChance_EnchantID% (get Enchants' Current Chance) 
     - Ex.; Please make sure the ID is the same as the one in the config **Enchants name is case sensitive**
     - %RevEnchants_Enchant_CurrentChance_Efficiency% 
