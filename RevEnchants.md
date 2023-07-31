@@ -138,8 +138,8 @@
      - %Rev_Enchant_Efficiency_Colour% get player enchants Colour
      - %Rev_Enchant_Efficiency_Name% get enchants Name
      - %Rev_Enchant_Efficiency_Level% get enchants Level
-         - %Rev_Enchant_Efficiency_Level_Formatted%
-         - %Rev_Enchant_Efficiency_Level_Roman%
+         - %Rev_Enchant_Efficiency_Formatted%
+         - %Rev_Enchant_Efficiency_Roman%
   - I highly recommend you to remove placeholders that you did not use or are disabled from the lore
 # LostShard
   - This is a way for the player to obtain a random Shard
