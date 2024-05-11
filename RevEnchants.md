@@ -267,6 +267,7 @@
 # Permissions
  - RevEnchants.Admin
  - RevEnchants.AutoLevelUpTool
+ - RevEnchants.Shards
  - RevEnchants.AutoRepair
  - RevEnchants.Repair
  - RevEnchants.Explosive
@@ -280,6 +281,7 @@
  - example:
  - RevEnchants.Withdraw.RevToken
 # Commands
+ - `/Shards`
  - `/RevEnchants`
  - `/re help`
  - `/re shardslots player Amount`
