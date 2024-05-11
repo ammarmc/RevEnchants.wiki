@@ -189,7 +189,7 @@
   - %RevEnchants_Tool_Energy_Percentage%  
   - %RevEnchants_Tool_Durability_Progress%  
   - %RevEnchants_Tool_Durability_Percentage%  
-  - %RevEnchants_Tool_Durability_Cost%  
+  - %RevEnchants_Durability_Cost%  
   - %RevEnchants_Momentum_Time%   
   - %RevEnchants_Momentum_Momentum%  
   - %RevEnchants_Momentum_Percentage%  
