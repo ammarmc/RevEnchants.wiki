@@ -66,3 +66,5 @@
    - chance to Smelt ores you mine
 - **BigBang**
    - Remove the whole mine
+- **Nuke**
+   - Break 6 * 6 area
