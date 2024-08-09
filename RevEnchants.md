@@ -9,14 +9,17 @@
 1. Open RevEnchantsPlus.zip 
 2. Drag and drop the following jar files into the `/plugins` directory:
   - [NBT API](https://www.spigotmc.org/resources/nbt-api.7939/)
-  - RevEnchantsPlus.jar
+  - RevEnchantsPlus.jar for versions 1.8 to 1.19
+  - RevEnchantsPlus.jar for versions 1.21 +
   - RevWorldEditGuardApiOld***
 	- ***ONLY USE THIS if your server runs on **versions 1.8 - 1.14**
 	- You must use **worldedit-bukkit-6.1.9** and **worldguard-6.2** for this to work!
   - RevWorldEditGuardApiNew
 	- Use this if your server runs on **versions 1.14 - 1.18**
 	- You must use **worldedit-bukkit-7.2.6** and **worldguard-bukkit-7.0.5** for this to work!  
-  
+  - RevWorldEditGuardApiLatest
+	- Use this if your server runs on **versions 1.21+**
+	- You must use **worldedit-latest update** and **worldguard-latest update** for this to work!  
 3. Restart the server
 - Get your license key by opening a ticket in our [Discord server](discord.gg/dUWt9PEht7)
 - open `/plugins/RevEnchants/License.yml` 
